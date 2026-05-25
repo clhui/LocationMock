@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 定位标记 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,28 C40.745,28 30,38.745 30,52 C30,70 54,88 54,88 C54,88 78,70 78,52 C78,38.745 67.255,28 54,28 Z M54,59 C50.134,59 47,55.866 47,52 C47,48.134 50.134,45 54,45 C57.866,45 61,48.134 61,52 C61,55.866 57.866,59 54,59 Z"/>
+
+    <!-- 信号波纹 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.3"
+        android:pathData="M54,18 C68.912,18 82.031,25.964 90.792,38 L83.857,43 C76.503,32.892 65.832,26 54,26 C42.168,26 31.497,32.892 24.143,43 L17.208,38 C25.969,25.964 39.088,18 54,18 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.15"
+        android:pathData="M54,10 C73.382,10 90.674,20.606 100.597,36 L93.662,41 C85.118,27.506 70.3,18 54,18 C37.7,18 22.882,27.506 14.338,41 L7.403,36 C17.326,20.606 34.618,10 54,10 Z"/>
+</vector>

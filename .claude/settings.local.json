@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem *)",
+      "Bash(Get-ChildItem -Path \"D:\\\\Projects\\\\CCProjects\\\\dingwei\" -Depth 1)",
+      "Bash(Select-Object Mode, Name)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}
